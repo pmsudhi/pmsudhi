@@ -11,7 +11,7 @@ engineering organisations from scratch, and still writing the core engines mysel
 | | |
 | --- | --- |
 | **0-to-1 builds** | Co-founded [<img src="icons/datahq.png" width="14" height="14" align="absmiddle" alt="" /> DataHQ](https://datahq.ai); architected [<img src="icons/zilmoney.png" width="14" height="14" align="absmiddle" alt="" /> Zil Money](https://zilmoney.com/)'s cloud platform and India R&D centre; started [<img src="icons/wasp3d.png" width="14" height="14" align="absmiddle" alt="" /> Beehive](https://www.wasp3d.com/)'s SaaS unit |
-| **Organisations built** | Scaled engineering centres from **4 to 143** people ([<img src="icons/zilmoney.png" width="14" height="14" align="absmiddle" alt="" /> Zil Money](https://zilmoney.com/)) and early startup to **150+ technical staff** ([<img src="icons/wasp3d.png" width="14" height="14" align="absmiddle" alt="" /> Beehive Systems](https://www.wasp3d.com/)) |
+| **Organisations built** | Scaled multi-team centres and EM benches from **4 to 143** ([<img src="icons/zilmoney.png" width="14" height="14" align="absmiddle" alt="" /> Zil Money](https://zilmoney.com/)) and startup to **150+ technical staff** ([<img src="icons/wasp3d.png" width="14" height="14" align="absmiddle" alt="" /> Beehive Systems](https://www.wasp3d.com/)) |
 | **Enterprise and fintech** | **22+ global brands in 8 countries** ([<img src="icons/datahq.png" width="14" height="14" align="absmiddle" alt="" /> DataHQ](https://datahq.ai)); **VISA** issuance and settlement rails ([<img src="icons/ewire.jpg" width="14" height="14" align="absmiddle" alt="" /> eWire](https://www.ewiresofttech.com/)); **90% lower** cloud cost ([<img src="icons/zilmoney.png" width="14" height="14" align="absmiddle" alt="" /> Zil.US](https://zil.us/)) |
 | **Real-time systems** | **Up to 500k tx/s** market data engine (**Finwiz**, CNBC); real-time 3D broadcast IP in **160+ countries** ([<img src="icons/wasp3d.png" width="14" height="14" align="absmiddle" alt="" /> **WASP3D**](https://www.wasp3d.com/), 1 of 3 globally) |
 | **Open-source engines** | [<img src="icons/github.svg" width="14" height="14" align="absmiddle" alt="" /> **Cameleer**](https://github.com/pmsudhi/cameleer) (2.5 ms startup, 7 MB RAM, 41.6k MCP calls/s, 0 deps); [<img src="icons/helixdb.jpg" width="14" height="14" align="absmiddle" alt="" /> **HelixDB**](https://github.com/HelixDB/helix-db) PRs (83.7% smaller DBs, 2.5x edge writes) |
@@ -97,16 +97,20 @@ test team directly).
 
 ## How I run engineering
 
-- **Reusable platform cores.** Ship the first product slice fast on clean internal protocols so
-  subsequent products reuse the same substrate without risking live production.
+- **Leadership bench and org health.** Scale multi-team organisations (4 to 143; startup to 150+)
+  by hiring and coaching engineering managers, growing internal leads, keeping team structures flat,
+  and tracking engagement and retention alongside delivery.
+- **Cross-functional alignment.** Partner directly with product, design, data science and commercial
+  leads on shared roadmaps, resolving cross-team dependency conflicts and architectural blockers
+  early when timelines cannot move.
 - **Governance ahead of headcount.** Put hiring standards, automated build and test gates, release
-  sign-offs, DevOps and security policies in place early when scaling R&D centres past 140 engineers.
-- **Unit economics in the specification.** Trained in Economics before software (BA in Economics,
-  University of Calicut, 1997; Executive Development Programme, XLRI Jamshedpur; Certified Scrum
-  Master); memory, latency, hardware footprint and gross margin sit in one design calculation.
-- **Measured gates.** Options are weighed in explicit trade-off tables with a verdict. A build starts
-  after a go/no-go measurement, every number carries its source and date, and benchmarks are written
-  so another engineer can rerun them.
+  sign-offs, DevOps and security policies in place before scale introduces operational drag.
+- **Reusable platform cores.** Ship the first product slice fast on clean internal protocols so
+  multiple product lines share the same substrate without risking live production.
+- **Unit economics and measured gates.** Trained in Economics before software (BA in Economics,
+  University of Calicut, 1997; Executive Development Programme in Building CHROs, XLRI Jamshedpur;
+  Certified Scrum Master). Options are weighed in explicit trade-off tables, memory, latency and
+  margin sit in one specification, and every benchmark carries a reproducible harness.
 
 ## Open-source engines and benchmarks
 
