@@ -17,7 +17,7 @@ keeping the interface, in three rules:
 - **Compatible.** I implement the standard your ecosystem already speaks (Apache Camel routes,
   JDBC, ODBC and ADBC, OCEL 2.x) and read the systems you already run, so adopting it means no
   rewrite and no retraining.
-- **Smaller and faster.** Standard-library Rust, one binary, commodity hardware, no runtime to install.
+- **Smaller and faster.** optimize storage and compute so that the applications can run on commodity hardware.
 - **Proven.** Every number names its method, its source and its cost. The harness is in the repo.
 
 | Layer | Project | Stays compatible with | Where it stands |
