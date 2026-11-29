@@ -3,18 +3,18 @@
 **Technocrat, 0-to-1 company builder and platform architect.**  
 **I make data infrastructure smaller, faster and measurable.**
 
-Co-founder and CTO at [DataHQ](https://datahq.ai). 26 years architecting platforms, building
+Co-founder and CTO at [<img src="icons/datahq.png" width="14" height="14" align="absmiddle" alt="" /> DataHQ](https://datahq.ai). 26 years architecting platforms, building
 engineering organisations from scratch, and still writing the core engines myself. Kochi, India.
 
-[LinkedIn](https://www.linkedin.com/in/sudhi/) · [DataHQ](https://datahq.ai) · [Cameleer](https://cameleer.ing/) · [X](https://x.com/pmsudhi) · pmsudhi@gmail.com
+[<img src="icons/linkedin.svg" width="14" height="14" align="absmiddle" alt="" /> LinkedIn](https://www.linkedin.com/in/sudhi/) · [<img src="icons/datahq.png" width="14" height="14" align="absmiddle" alt="" /> DataHQ](https://datahq.ai) · [<img src="icons/cameleer.svg" width="14" height="14" align="absmiddle" alt="" /> Cameleer](https://cameleer.ing/) · [<img src="icons/x.svg" width="14" height="14" align="absmiddle" alt="" /> X](https://x.com/pmsudhi) · [<img src="icons/gmail.svg" width="14" height="14" align="absmiddle" alt="" /> pmsudhi@gmail.com](mailto:pmsudhi@gmail.com)
 
 | | |
 | --- | --- |
-| **0-to-1 builds** | Co-founded [DataHQ](https://datahq.ai); architected [Zil Money](https://zilmoney.com/)'s cloud platform and India R&D centre; started Beehive's SaaS unit |
-| **Organisations built** | Scaled engineering centres from **4 to 143** people (Zil Money) and early startup to **150+ technical staff** (Beehive Systems) |
-| **Enterprise and fintech** | **22+ global brands in 8 countries** (DataHQ); **VISA** issuance and settlement rails ([eWire](https://www.ewiresofttech.com/)); **90% lower** cloud cost ([Zil.US](https://zil.us/)) |
-| **Real-time systems** | **Up to 500k tx/s** market data engine (**Finwiz**, CNBC); real-time 3D broadcast IP in **160+ countries** (**WASP3D**, 1 of 3 globally) |
-| **Open-source engines** | **[Cameleer](https://github.com/pmsudhi/cameleer)** (2.5 ms startup, 7 MB RAM, 41.6k MCP calls/s, 0 deps); **[HelixDB](https://github.com/HelixDB/helix-db)** PRs (83.7% smaller DBs, 2.5x edge writes) |
+| **0-to-1 builds** | Co-founded [<img src="icons/datahq.png" width="14" height="14" align="absmiddle" alt="" /> DataHQ](https://datahq.ai); architected [<img src="icons/zilmoney.png" width="14" height="14" align="absmiddle" alt="" /> Zil Money](https://zilmoney.com/)'s cloud platform and India R&D centre; started [<img src="icons/wasp3d.png" width="14" height="14" align="absmiddle" alt="" /> Beehive](https://www.wasp3d.com/)'s SaaS unit |
+| **Organisations built** | Scaled engineering centres from **4 to 143** people ([<img src="icons/zilmoney.png" width="14" height="14" align="absmiddle" alt="" /> Zil Money](https://zilmoney.com/)) and early startup to **150+ technical staff** ([<img src="icons/wasp3d.png" width="14" height="14" align="absmiddle" alt="" /> Beehive Systems](https://www.wasp3d.com/)) |
+| **Enterprise and fintech** | **22+ global brands in 8 countries** ([<img src="icons/datahq.png" width="14" height="14" align="absmiddle" alt="" /> DataHQ](https://datahq.ai)); **VISA** issuance and settlement rails ([<img src="icons/ewire.jpg" width="14" height="14" align="absmiddle" alt="" /> eWire](https://www.ewiresofttech.com/)); **90% lower** cloud cost ([<img src="icons/zilmoney.png" width="14" height="14" align="absmiddle" alt="" /> Zil.US](https://zil.us/)) |
+| **Real-time systems** | **Up to 500k tx/s** market data engine (**Finwiz**, CNBC); real-time 3D broadcast IP in **160+ countries** ([<img src="icons/wasp3d.png" width="14" height="14" align="absmiddle" alt="" /> **WASP3D**](https://www.wasp3d.com/), 1 of 3 globally) |
+| **Open-source engines** | [<img src="icons/github.svg" width="14" height="14" align="absmiddle" alt="" /> **Cameleer**](https://github.com/pmsudhi/cameleer) (2.5 ms startup, 7 MB RAM, 41.6k MCP calls/s, 0 deps); [<img src="icons/helixdb.jpg" width="14" height="14" align="absmiddle" alt="" /> **HelixDB**](https://github.com/HelixDB/helix-db) PRs (83.7% smaller DBs, 2.5x edge writes) |
 
 ## Architecture and platform principles
 
@@ -34,17 +34,17 @@ open-source engines, I design around three rules:
 
 | Layer | System | Interfaces and standards | Status |
 | --- | --- | --- | --- |
-| Enterprise ledger | **DataFabric** ([DataHQ](https://datahq.ai)) | POS, ERP, WMS, TMS, HRMS, aggregators, banks | In production: 22+ brands, 8 countries |
-| Integration and agents | **[Cameleer](https://github.com/pmsudhi/cameleer)** | Apache Camel YAML/XML DSLs, MCP, HTTP | Public, v0.5; TEE attestation next |
-| Storage | **[HelixDB](https://github.com/HelixDB/helix-db)** (upstream) | Existing database files open unchanged | 2 PRs merged |
+| Enterprise ledger | **DataFabric** ([<img src="icons/datahq.png" width="14" height="14" align="absmiddle" alt="" /> DataHQ](https://datahq.ai)) | POS, ERP, WMS, TMS, HRMS, aggregators, banks | In production: 22+ brands, 8 countries |
+| Integration and agents | [<img src="icons/cameleer.svg" width="14" height="14" align="absmiddle" alt="" /> **Cameleer**](https://github.com/pmsudhi/cameleer) | Apache Camel YAML/XML DSLs, MCP, HTTP | Public, v0.5; TEE attestation next |
+| Storage | [<img src="icons/helixdb.jpg" width="14" height="14" align="absmiddle" alt="" /> **HelixDB**](https://github.com/HelixDB/helix-db) (upstream) | Existing database files open unchanged | 2 PRs merged |
 | Process mining | **pm-engine** | OCEL 2.x, OCEL-Graph RFC, pm4py target | Private; phase gates measured |
 | Connectivity | **karez** | PG, MySQL, MSSQL, SQLite, Arrow, JDBC/ODBC/ADBC | Private; design stage |
 | Web runtime | **simoom** | HTTP/1.1, HTTP/2, HTTP/3 (std-only) | Private; powers Cameleer |
-| Personal data | **[KnowDB](https://github.com/pmsudhi/PKC)** | Email, calendar, contacts (local-first) | Private; pre-build |
+| Personal data | [<img src="icons/github.svg" width="14" height="14" align="absmiddle" alt="" /> **KnowDB**](https://github.com/pmsudhi/PKC) | Email, calendar, contacts (local-first) | Private; pre-build |
 
 ## Platforms and organisations built
 
-### DataHQ: Co-founder and CTO (2021 to present)
+### [<img src="icons/datahq.png" width="16" height="16" align="absmiddle" alt="" /> DataHQ](https://datahq.ai): Co-founder and CTO (2021 to present)
 
 Enterprise data usually has to be copied into cloud data-warehouse software before finance or
 operations can use it. I co-founded [DataHQ](https://datahq.ai) to keep that data inside the
@@ -66,18 +66,18 @@ production across **22+ global brands in 8 countries**.
 
 ### Fintech and payment rails (2021 to 2022)
 
-- **[Zil Money](https://zilmoney.com/) / [Zil.US](https://zil.us/): CTO, then Consultant CTO.**
+- **[<img src="icons/zilmoney.png" width="14" height="14" align="absmiddle" alt="" /> Zil Money](https://zilmoney.com/) / [Zil.US](https://zil.us/): CTO, then Consultant CTO.**
   Architected the US neobanking and white-label API banking platform and its fraud-detection
   methodology. Delivered the first new product MVP in one month on shared components so subsequent
   products launched without disrupting live traffic. Moved the stack to serverless AWS compute,
   database and Redis caching, cutting cloud infrastructure cost by **90%** (100x scalability ceiling),
   and built the India R&D centre from **4 to 143 engineers**.
-- **[eWire Softtech](https://www.ewiresofttech.com/): Fractional CTO (plus CTO advisory to three firms).**
+- **[<img src="icons/ewire.jpg" width="14" height="14" align="absmiddle" alt="" /> eWire Softtech](https://www.ewiresofttech.com/): Fractional CTO (plus CTO advisory to three firms).**
   Guided architecture, security policy and deployment enabling small and cooperative banks to connect
   to the **VISA** network: IBAN management, KYC, prepaid instruments, card issuance, real-time card
   settlement, custom ATM settlement frameworks and **ISO 20022** messaging.
 
-### Broadcast and capital-market platforms: Beehive Systems (2000 to 2020)
+### Broadcast and capital-market platforms: [<img src="icons/wasp3d.png" width="16" height="16" align="absmiddle" alt="" /> Beehive Systems](https://www.wasp3d.com/) (2000 to 2020)
 
 Joined as an early programmer and progressed through **Lead Programmer (team of 12)**, **.NET Product
 Architect** and **Head of Product Delivery and Third-Party Integration** as the company grew to
@@ -86,8 +86,8 @@ test team directly).
 
 - **WASP3D and OEM platform.** Built core workflow and services, studio hardware integrations (PTZ and
   XYZ tracked cameras, speed guns, real-time clocks) and the external protocol, API and SDK for
-  **WASP3D**: one of three companies worldwide to develop and commercialise proprietary real-time 3D
-  broadcast graphics IP.
+  [**WASP3D**](https://www.wasp3d.com/): one of three companies worldwide to develop and commercialise
+  proprietary real-time 3D broadcast graphics IP.
 - **Finwiz.** Co-built a real-time multi-exchange stock-market data and analytics engine handling up to
   **500,000 transactions/s**, used on air by broadcasters including **CNBC**.
 - **0-to-1 SaaS unit and live global events.** Containerised legacy products, set up a development
@@ -113,9 +113,9 @@ test team directly).
 Alongside DataHQ, I write and benchmark zero-dependency infrastructure engines to keep platform layers
 small and verifiable.
 
-### Cameleer: Apache Camel without the JVM, and the trusted action layer for AI agents
+### [<img src="icons/cameleer.svg" width="16" height="16" align="absmiddle" alt="" /> Cameleer](https://cameleer.ing/): Apache Camel without the JVM, and the trusted action layer for AI agents
 
-[Cameleer](https://github.com/pmsudhi/cameleer) ([site](https://cameleer.ing/), Apache-2.0) runs your
+[<img src="icons/github.svg" width="14" height="14" align="absmiddle" alt="" /> Cameleer](https://github.com/pmsudhi/cameleer) ([<img src="icons/cameleer.svg" width="14" height="14" align="absmiddle" alt="" /> site](https://cameleer.ing/), Apache-2.0) runs your
 Apache Camel routes, patterns and endpoint URIs unchanged as one native Rust binary, with zero
 dependencies across 230 components and 2,800+ tests. Serve the same routes as MCP tools and it becomes
 the layer between an AI agent and your systems: **the model decides what, a tested route decides how,
@@ -140,7 +140,7 @@ routes, identical cloud servers, mean of two runs.
 Cameleer leads on throughput in all 11 scenarios (1.7x to 8.7x Camel on the JVM, about 440x faster
 startup and about 50x less memory) and on p99 latency in 8 of 9. The ninth, HTTP into Kafka, is
 slightly worse (8.6 ms against 7.8 ms) while serving 1.7x the requests. Method, raw data and every
-scenario: [docs/BENCHMARKS.md](https://github.com/pmsudhi/cameleer/blob/main/docs/BENCHMARKS.md). Rerun
+scenario: [<img src="icons/github.svg" width="13" height="13" align="absmiddle" alt="" /> docs/BENCHMARKS.md](https://github.com/pmsudhi/cameleer/blob/main/docs/BENCHMARKS.md). Rerun
 it with `scripts/cloud-bench` for about a dollar of cloud time.
 
 #### The action layer: routes as MCP tools
@@ -200,21 +200,21 @@ TEE agent and it has not yet run on real TEE hardware. Cameleer does not verify 
 chains itself; a client uses the platform's verifier. There is no gateway policy for remote servers,
 no sealed secrets yet, and no protection against physical attacks on the host. The manifest means
 "this exact release" when the image is pinned by digest. Details in
-[docs/guides/attestation.md](https://github.com/pmsudhi/cameleer/blob/main/docs/guides/attestation.md).
+[<img src="icons/github.svg" width="13" height="13" align="absmiddle" alt="" /> docs/guides/attestation.md](https://github.com/pmsudhi/cameleer/blob/main/docs/guides/attestation.md).
 
-### Merged upstream: HelixDB
+### Merged upstream: [<img src="icons/helixdb.jpg" width="16" height="16" align="absmiddle" alt="" /> HelixDB](https://github.com/HelixDB/helix-db)
 
-[HelixDB](https://github.com/HelixDB/helix-db) is a Rust graph and vector database with 6.3k stars.
+[<img src="icons/github.svg" width="14" height="14" align="absmiddle" alt="" /> HelixDB](https://github.com/HelixDB/helix-db) is a Rust graph and vector database with 6.3k stars.
 Each PR carries a reproducible harness and states its costs next to its gains.
 
 | PR | What changed | Result | How it was measured |
 | --- | --- | --- | --- |
-| [#1255](https://github.com/HelixDB/helix-db/pull/1255) | zstd compression of SST and WAL blocks | Graph databases **83.7% smaller**, vector databases **46.5% smaller** on disk (S3: 82.7% and 37.6%). Writes cost at most 3.7% more. A cold vector read on local disk is 19.5% slower. | Median of 6 runs on two 4-vCPU droplets |
-| [#1220](https://github.com/HelixDB/helix-db/pull/1220) | Stop flushing deferred index state before element reads | Edge writes **2.5x faster** (2,811 to 7,098 per second). A real 21k-event log imports in 52 s instead of 124 s. | One run each, Windows, release build |
+| [<img src="icons/github.svg" width="13" height="13" align="absmiddle" alt="" /> #1255](https://github.com/HelixDB/helix-db/pull/1255) | zstd compression of SST and WAL blocks | Graph databases **83.7% smaller**, vector databases **46.5% smaller** on disk (S3: 82.7% and 37.6%). Writes cost at most 3.7% more. A cold vector read on local disk is 19.5% slower. | Median of 6 runs on two 4-vCPU droplets |
+| [<img src="icons/github.svg" width="13" height="13" align="absmiddle" alt="" /> #1220](https://github.com/HelixDB/helix-db/pull/1220) | Stop flushing deferred index state before element reads | Edge writes **2.5x faster** (2,811 to 7,098 per second). A real 21k-event log imports in 52 s instead of 124 s. | One run each, Windows, release build |
 
-[#1216](https://github.com/HelixDB/helix-db/pull/1216) found why writes slowed as a label grew: every
+[<img src="icons/github.svg" width="13" height="13" align="absmiddle" alt="" /> #1216](https://github.com/HelixDB/helix-db/pull/1216) found why writes slowed as a label grew: every
 write re-read the whole label bitmap. The maintainers shipped a generalised fix as
-[#1239](https://github.com/HelixDB/helix-db/pull/1239).
+[<img src="icons/github.svg" width="13" height="13" align="absmiddle" alt="" /> #1239](https://github.com/HelixDB/helix-db/pull/1239).
 
 ### Also building
 
@@ -228,12 +228,12 @@ write re-read the whole label bitmap. The maintainers shipped a generalised fix 
   Nothing is measured yet, and the targets are labelled as targets.
 - **simoom** (private). A standard-library-only HTTP/1.1, HTTP/2 and HTTP/3 engine for edge devices,
   functions and servers. It is Cameleer's HTTP engine.
-- **KnowDB** (private, [releases](https://github.com/pmsudhi/PKC)). A local-first assistant over email,
+- **KnowDB** (private, [<img src="icons/github.svg" width="13" height="13" align="absmiddle" alt="" /> releases](https://github.com/pmsudhi/PKC)). A local-first assistant over email,
   calendar and contacts that never sends your data anywhere you did not ask.
 
 ## Talk to me about
 
 0-to-1 platform and product architecture, enterprise operational ledgers on hardware you own, payment
 and settlement rails, scaling deep-tech R&D centres, moving Camel routes off the JVM, safe and
-provable AI agent infrastructure, and advisory CTO roles. pmsudhi@gmail.com or
-[LinkedIn](https://www.linkedin.com/in/sudhi/).
+provable AI agent infrastructure, and advisory CTO roles. [<img src="icons/gmail.svg" width="14" height="14" align="absmiddle" alt="" /> pmsudhi@gmail.com](mailto:pmsudhi@gmail.com) or
+[<img src="icons/linkedin.svg" width="14" height="14" align="absmiddle" alt="" /> LinkedIn](https://www.linkedin.com/in/sudhi/).
